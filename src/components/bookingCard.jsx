@@ -1,4 +1,4 @@
-const Card = ({ title, description, color }) => {
+const BookingCard = ({ title, description, color }) => {
   return (
     <>
       <div class="rounded-lg border overflow-hidden bg-white border-slate-200 shadow-slate-950/5 w-full max-w-[26rem] shadow-lg">
@@ -226,4 +226,4 @@ const Card = ({ title, description, color }) => {
   );
 };
 
-export default Card;
+export default BookingCard;
