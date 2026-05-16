@@ -1,9 +1,11 @@
 import { useState } from "react";
 import BookingCard from "./components/bookingCard";
-import HorizontalCard from "./components/horizontalCard";
+import ServiceCard from "./components/serviceCard";
 import NavBar from "./components/navBar";
 import "./App.css";
-import BackgroundBogCard from "./components/backgroundBlogCard";
+import BackgroundBlogCard from "./components/backgroundBlogCard";
+import AboutMeCard from "./components/aboutMe";
+import FaqItem from "./components/faqItem";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -14,78 +16,127 @@ function App() {
   const title = "JennBtheGem Lash & Brow Studio";
   const description =
     "Welcome to our lash and brow studio! We offer a range of services to enhance your natural beauty. Whether you're looking for a subtle lift or a dramatic transformation, our skilled technicians are here to help you achieve the look you desire. Book an appointment today and let us pamper you!";
+  const faqData = [
+    {
+      id: 1,
+      question: "What is your return policy?",
+      answer:
+        "We offer a 30-day return policy for all unused items in their original packaging. Simply contact our support team to initiate the process, and we'll provide a return shipping label.",
+    },
+    {
+      id: 2,
+      question: "How do I track my order?",
+      answer:
+        "Once your order ships, you will receive a tracking number via email. You can enter that number on our tracking page to see real-time updates on your shipment's progress.",
+    },
+    {
+      id: 3,
+      question: "Do you ship internationally?",
+      answer:
+        "Yes, we ship to over 100 countries worldwide. Shipping costs and delivery times vary depending on the destination. You can calculate your exact shipping rate at checkout.",
+    },
+  ];
+
+  const serviceData = [
+    {
+      id: 1,
+      title: "EyeLash Lamination",
+      description:
+        "Enhance your natural lashes with our eyelash lamination service, designed to lift, curl, and define your lashes for a fuller, longer-looking appearance without extensions. Enjoy low-maintenance beauty with results that last for weeks.",
+      type: "service",
+    },
+    {
+      id: 2,
+      title: "EyeBrow Tinting",
+      description:
+        "Our eyebrow tinting service adds depth, definition, and color to your brows, creating a fuller and more polished look tailored to your features. Perfect for enhancing natural brows and simplifying your daily beauty routine",
+      type: "service",
+    },
+    {
+      id: 3,
+      title: "EyeBrow Threading",
+      description:
+        "Experience precise and gentle eyebrow threading for beautifully shaped brows with clean, defined lines. This traditional hair removal technique provides accurate shaping while being suitable for sensitive skin.",
+      type: "service",
+    },
+    {
+      id: 4,
+      title: "EyeBrow Lifting",
+      description:
+        "Achieve fuller, lifted, and perfectly styled brows with our eyebrow lifting service. Designed to smooth and shape brow hairs into place, this treatment creates a naturally fuller and more defined appearance that lasts for weeks.",
+      type: "service",
+    },
+    {
+      id: 5,
+      title: "French Tip Press-on Nails",
+      description:
+        "Designed for a clean, classy, and timeless look. Each set is handcrafted for a salon-quality finish that’s reusable, durable, and easy to apply. Jewel add-ons and custom embellishments are available for an additional charge.",
+      type: "service",
+    },
+    {
+      id: 6,
+      title: "Lymphatic Drainage Massage",
+      description:
+        "Enjoy a complimentary 10-minute lymphatic drainage session designed to promote relaxation, reduce puffiness, and support healthy circulation. This gentle add-on treatment leaves you feeling refreshed, lighter, and rejuvenated.",
+      type: "service",
+    },
+  ];
 
   return (
-    <div id="main-container" class="w-full">
+    <div id="main-container" class="w-full flex items-center flex-col">
       <NavBar />
-      <BackgroundBogCard
+      <BackgroundBlogCard
         imgUrl={bgImgUrl}
         title={title}
         description={description}
       />
-      <h2 class="text-3xl font-bold text-gray-900 mb-4">Services</h2>
       <div
-        className="f-page-bottom-horizontal-cards"
-        class="justify-center gap-4 w-screen"
+        className="services-section"
+        id="service-section"
+        class="justify-center gap-4 w-screen flex flex-col items-center"
       >
-        <HorizontalCard
-          title="Horizontal Card"
-          description="This is a horizontal card."
-          color="green-500"
-        />
-        <HorizontalCard
-          title="Horizontal Card"
-          description="This is a horizontal card."
-          color="green-500"
-        />
+        <h2 class="text-3xl font-bold text-gray-900 mb-4 text-center">
+          All Services
+        </h2>
+        <div className="horizontal-scroll-container">
+          {serviceData.map((service) => (
+            <ServiceCard
+              key={service.id}
+              title={service.title}
+              description={service.description}
+              type={service.type}
+            />
+          ))}
+        </div>
       </div>
 
-      <div class="max-w-4xl mx-auto p-4">
-        {/* <!-- Card Container --> */}
-        <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
-          {/* <!-- Image Section (Left) --> */}
-          <div class="md:w-2/5 flex-shrink-0">
-            <img
-              class="h-64 w-full object-cover md:h-full"
-              src="https://unsplash.com"
-              alt="About Me Image"
-            />
-          </div>
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+      <AboutMeCard />
 
-          {/* <!-- Text Section (Right) --> */}
-          <div class="p-6 md:p-8 flex flex-col justify-center">
-            <h2 class="text-3xl font-bold text-gray-900 mb-4">
-              Hello, I'm <span class="text-blue-600">Jennifer</span>
-            </h2>
+      <div
+        id="faq-section"
+        className="bg-gray-50 py-16 px-4 font-sans antialiased"
+      >
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-bold text-gray-900 text-center mb-8">
+            Frequently Asked Questions
+          </h2>
 
-            <p class="text-gray-600 mb-4 leading-relaxed">
-              I am a passionate creative developer with over five years of
-              experience building engaging, user-centric web applications. My
-              expertise lies in crafting seamless front-end experiences using
-              modern frameworks like Tailwind CSS, React, and Vue, ensuring high
-              performance and accessibility for every user.
-            </p>
-
-            <p class="text-gray-600 leading-relaxed">
-              Beyond code, I love exploring the intersection of design and
-              functionality, often contributing to open-source projects. When
-              I'm not developing, you can find me hiking or capturing landscapes
-              with my camera. I'm always looking for new challenges to expand my
-              skill set.
-            </p>
-
-            {/* <!-- Optional Button --> */}
-            <div class="mt-6">
-              <a
-                href="#"
-                class="inline-block bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition"
-              >
-                Contact Me
-              </a>
-            </div>
+          <div className="space-y-4">
+            {faqData.map((item) => (
+              <FaqItem
+                key={item.id}
+                question={item.question}
+                answer={item.answer}
+              />
+            ))}
           </div>
         </div>
       </div>
+
+      <footer>
+        <p>&copy; 2026 JennBdaGem. All Rights Reserved.</p>
+      </footer>
     </div>
   );
 }

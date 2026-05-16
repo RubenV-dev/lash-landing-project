@@ -1,19 +1,19 @@
 const NavBar = () => {
   return (
-    <nav class="rounded-lg border shadow-lg z-50overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 sticky top-0 mx-auto w-full">
+    <nav class="rounded-lg border shadow-lg z-50 overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 sticky top-0 mx-auto w-full">
       <div class="flex items-center">
         <a
-          href="#"
+          href="#main-container"
           class="font-sans antialiased text-sm text-current ml-2 mr-2 block py-1 font-semibold"
         >
           JennBdaGem
         </a>
         <hr class="ml-1 mr-1.5 hidden h-5 w-px border-l border-t-0 border-secondary-dark lg:block" />
-        <div class="hidden lg:block">
+        <div class="hidden lg:block" id="navbarCollapse">
           <ul class="mt-4 flex flex-col gap-x-3 gap-y-1.5 lg:mt-0 lg:flex-row lg:items-center">
             <li>
               <a
-                href="#"
+                href="#service-section"
                 class="font-sans antialiased text-sm text-current flex items-center gap-x-2 p-1 hover:text-primary"
               >
                 <svg
@@ -68,7 +68,7 @@ const NavBar = () => {
             </li>
             <li>
               <a
-                href="#"
+                href="#about-me-section"
                 class="font-sans antialiased text-sm text-current flex items-center gap-x-2 p-1 hover:text-primary"
               >
                 <svg
@@ -105,7 +105,7 @@ const NavBar = () => {
             </li>
             <li>
               <a
-                href="#"
+                href="#faq-section"
                 class="font-sans antialiased text-sm text-current flex items-center gap-x-2 p-1 hover:text-primary"
               >
                 <svg

@@ -1,6 +1,6 @@
-const BackgroundBogCard = ({ imgUrl, title, description }) => {
+const BackgroundBlogCard = ({ imgUrl, title, description }) => {
   return (
-    <div class="rounded-lg border shadow-sm bg-white border-slate-200 shadow-slate-950/5 relative flex h-[40rem] w-full flex-col items-end justify-center overflow-hidden text-center">
+    <div class="max-w-7xl rounded-lg border shadow-sm bg-white border-slate-200 shadow-slate-950/5 relative flex h-[30vh] w-full flex-col items-end justify-center overflow-hidden text-center">
       <div class="p-2">
         <div class="absolute inset-0 m-0 h-full w-full rounded-none bg-cover bg-center">
           <img
@@ -23,4 +23,4 @@ const BackgroundBogCard = ({ imgUrl, title, description }) => {
   );
 };
 
-export default BackgroundBogCard;
+export default BackgroundBlogCard;
