@@ -40,41 +40,48 @@ function App() {
   const serviceData = [
     {
       id: 1,
+      title: "Eyelash Extensions",
+      description:
+        "Professional eyelash extension services focused on beauty, confidence, and self-care. Customized lashes for every style and occasion",
+      type: "service",
+    },
+    {
+      id: 2,
       title: "EyeLash Lamination",
       description:
         "Enhance your natural lashes with our eyelash lamination service, designed to lift, curl, and define your lashes for a fuller, longer-looking appearance without extensions. Enjoy low-maintenance beauty with results that last for weeks.",
       type: "service",
     },
     {
-      id: 2,
+      id: 3,
       title: "EyeBrow Tinting",
       description:
         "Our eyebrow tinting service adds depth, definition, and color to your brows, creating a fuller and more polished look tailored to your features. Perfect for enhancing natural brows and simplifying your daily beauty routine",
       type: "service",
     },
     {
-      id: 3,
+      id: 4,
       title: "EyeBrow Threading",
       description:
         "Experience precise and gentle eyebrow threading for beautifully shaped brows with clean, defined lines. This traditional hair removal technique provides accurate shaping while being suitable for sensitive skin.",
       type: "service",
     },
     {
-      id: 4,
+      id: 5,
       title: "EyeBrow Lifting",
       description:
         "Achieve fuller, lifted, and perfectly styled brows with our eyebrow lifting service. Designed to smooth and shape brow hairs into place, this treatment creates a naturally fuller and more defined appearance that lasts for weeks.",
       type: "service",
     },
     {
-      id: 5,
+      id: 6,
       title: "French Tip Press-on Nails",
       description:
         "Designed for a clean, classy, and timeless look. Each set is handcrafted for a salon-quality finish that’s reusable, durable, and easy to apply. Jewel add-ons and custom embellishments are available for an additional charge.",
       type: "service",
     },
     {
-      id: 6,
+      id: 7,
       title: "Lymphatic Drainage Massage",
       description:
         "Enjoy a complimentary 10-minute lymphatic drainage session designed to promote relaxation, reduce puffiness, and support healthy circulation. This gentle add-on treatment leaves you feeling refreshed, lighter, and rejuvenated.",
@@ -83,7 +90,7 @@ function App() {
   ];
 
   return (
-    <div id="main-container" class="w-full flex items-center flex-col">
+    <div id="main-container" className="w-full flex items-center flex-col">
       <NavBar />
       <BackgroundBlogCard
         imgUrl={bgImgUrl}
@@ -91,11 +98,10 @@ function App() {
         description={description}
       />
       <div
-        className="services-section"
         id="service-section"
-        class="justify-center gap-4 w-screen flex flex-col items-center"
+        className="services-section justify-center gap-4 w-screen flex flex-col items-center"
       >
-        <h2 class="text-3xl font-bold text-gray-900 mb-4 text-center">
+        <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">
           All Services
         </h2>
         <div className="horizontal-scroll-container">
@@ -110,7 +116,7 @@ function App() {
         </div>
       </div>
 
-      <h2 class="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+      <h2 className="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
       <AboutMeCard />
 
       <div

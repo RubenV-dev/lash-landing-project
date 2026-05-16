@@ -1,12 +1,10 @@
 import React, { useState } from "react";
 
-// Single FAQ Item Component
 function FaqItem({ question, answer }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
-      {/* Question Header */}
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full flex justify-between items-center px-6 py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-xl"
