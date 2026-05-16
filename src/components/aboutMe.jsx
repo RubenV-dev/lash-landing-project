@@ -1,7 +1,10 @@
 const AboutMeCard = ({ imgUrl, title, description }) => {
   return (
     <div className="max-w-7xl mx-auto p-4" id="about-me-section">
-      <div className="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+      <h2 className="text-3xl font-bold text-gray-900 mb-4 mt-4 text-center">
+        About Technician
+      </h2>
+      <div className="bg-pink-100 rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
         <div className="md:w-2/5 flex-shrink-0">
           <img
             className="h-64 w-full object-cover md:h-full"
@@ -9,10 +12,9 @@ const AboutMeCard = ({ imgUrl, title, description }) => {
             alt="About Me Image"
           />
         </div>
-
         <div className="p-6 md:p-8 flex flex-col justify-center">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
-            Hello, I'm <span className="text-blue-600">Jennifer</span>
+            Hello, I'm <span className="text-red-500">Jennifer</span>.
           </h2>
 
           <p className="text-gray-600 mb-4 leading-relaxed">

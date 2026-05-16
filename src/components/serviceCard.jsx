@@ -1,12 +1,7 @@
 const ServiceCard = ({ title, description, type = undefined }) => {
   return (
-    <div className=" max-w-7xl mx-auto rounded-lg border overflow-hidden bg-white border-slate-200 shadow-slate-950/5 w-full shadow-lg">
-      <div className="rounded-lg border shadow-sm overflow-hidden bg-white border-slate-200 shadow-slate-950/5 flex h-full w-full flex-row">
-        <img
-          className="w-2/5 object-cover"
-          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
-          alt="card-image"
-        />
+    <div className=" max-w-7xl mx-auto rounded-lg border overflow-hidden bg-white border-gray-200 shadow-slate-950/5 w-full shadow-sm">
+      <div className="rounded-lg border shadow-sm overflow-hidden bg-pink-100 border-gray-200 shadow-slate-950/5 flex h-full w-full flex-row">
         <div className="w-full h-max rounded p-4">
           <small className="font-sans antialiased text-sm mb-4 font-bold uppercase text-slate-600">
             {type && type}
@@ -18,7 +13,13 @@ const ServiceCard = ({ title, description, type = undefined }) => {
             {description && description}
           </p>
           <p>Price: $XX.XX</p>
+          <p>Estimated Time: xx minutes</p>
         </div>
+        <img
+          className="w-2/5 object-cover"
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+          alt="card-image"
+        />
       </div>
     </div>
   );

@@ -90,7 +90,10 @@ function App() {
   ];
 
   return (
-    <div id="main-container" className="w-full flex items-center flex-col">
+    <div
+      id="main-container"
+      className="w-full flex items-center flex-col bg-pink-100"
+    >
       <NavBar />
       <BackgroundBlogCard
         imgUrl={bgImgUrl}
@@ -101,7 +104,7 @@ function App() {
         id="service-section"
         className="services-section justify-center gap-4 w-screen flex flex-col items-center"
       >
-        <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">
+        <h2 className="text-3xl font-bold text-gray-900 mb-4 mt-4">
           All Services
         </h2>
         <div className="horizontal-scroll-container">
@@ -115,15 +118,13 @@ function App() {
           ))}
         </div>
       </div>
-
-      <h2 className="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
       <AboutMeCard />
 
       <div
         id="faq-section"
-        className="bg-gray-50 py-16 px-4 font-sans antialiased"
+        className="bg-pink-100 py-16 px-4 font-sans antialiased"
       >
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto rounded-2xl shadow-xl p-4">
           <h2 className="text-3xl font-bold text-gray-900 text-center mb-8">
             Frequently Asked Questions
           </h2>
